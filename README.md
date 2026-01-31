@@ -23,15 +23,19 @@ The goal of this assignment was to practice working with APIs, asynchronous data
 Here’s a snapshot of the skills and tools used in this project:
 
 *Languages 💻* 
+
 HTML5, CSS3, JavaScript
 
 *Frameworks and Libraries 🛠️* 
+
 Sass, GreenSock
 
 *Data Handling 📡*
+
 AJAX, Fetch API, Template Element, Error Handling, Loading States
 
 *Tool 🧰* 
+
 Git, GitHub
 
 - Languages 💻
