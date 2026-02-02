@@ -7,11 +7,114 @@
     <title>Star Wars</title>
     <link href="css/grid.css" rel="stylesheet">
     <link href="css/main.css" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/bb4be9e166.js" crossorigin="anonymous"></script>
     <script type="module" defer src="js/home.js"></script>
 </head>
 
 <body>
+    <h1 class="hidden">Welcome to StarWars Guide Page</h1>
 
+    <header>
+        <h2 class="hidden">Navigation bar</h2>
+        <!-- Mobile Nav -->
+        <nav id="mobile-nav">
+            <h3 class="hidden">Mobile Navigation</h3>
+
+            <a href="index.html">
+                <img src="images/sw_logo.svg" alt="Star Wars Logo">
+            </a>
+
+            <button id="hamburgerBtn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+        </nav>
+
+        <!-- Hamburger Menu -->
+        <nav id="hamburgerMenu">
+            <h3 class="hidden">Mobile Menu</h3>
+
+            <div id="hamburgerHead">
+                <a href="index.html">
+                    <img src="images/sw_logo.svg" alt="Star Wars Logo">
+                </a>
+
+                <button id="closeHamburger">
+                    <i class="fa fa-times" aria-hidden="true"></i>
+                </button>
+            </div>
+
+            <ul>
+                <li><a href="#">Explore</a></li>
+                <li><a href="#">Visit Star Wars</a></li>
+            </ul>
+
+            <ul id="social-media-lists">
+                <li>
+                    <a href="https://www.instagram.com/starwars/" target="_blank">
+                        <i class="fa-brands fa-instagram"></i></a>
+                </li>
+                <li>
+                    <a href="https://x.com/starwars" target="_blank">
+                        <i class="fa-brands fa-facebook"></i></a>
+                </li>
+                <li>
+                    <a href="https://www.facebook.com/StarWars" target="_blank">
+                        <i class="fa-brands fa-x-twitter"></i></a>
+                </li>
+                <li>
+                    <a href="https://www.youtube.com/user/starwars" target="_blank">
+                        <i class="fa-brands fa-youtube"></i></a>
+                </li>
+            </ul>
+
+        </nav>
+
+        <!-- Desktop Nav -->
+        <nav id="main-nav">
+            <h3 class="hidden">Desktop Navigation</h3>
+
+            <ul>
+                <li>
+                    <a href="https://www.instagram.com/starwars/" target="_blank">
+                        <i class="fa-brands fa-instagram"></i></a>
+                </li>
+                <li>
+                    <a href="https://x.com/starwars" target="_blank">
+                        <i class="fa-brands fa-facebook"></i></a>
+                </li>
+                <li>
+                    <a href="https://www.facebook.com/StarWars" target="_blank">
+                        <i class="fa-brands fa-x-twitter"></i></a>
+                </li>
+                <li>
+                    <a href="https://www.youtube.com/user/starwars" target="_blank">
+                        <i class="fa-brands fa-youtube"></i></a>
+                </li>
+            </ul>
+
+            <a href="index.html">
+                <img class="main-logo" src="images/sw_logo.svg" alt="Star Wars Logo">
+            </a>
+
+            <div class="main-nav-wrap">
+                <a href="#overviewSect">Explore</a>
+                <a id="starwars-web" href="https://www.starwars.com/" target="_blank">
+                    <i class="fa-solid fa-jedi"></i>Visit Star Wars</a>
+            </div>
+        </nav>
+
+    </header>
+
+    <section id="hero-sect">
+        <h2>DISCOVER THE SAGA</h2>
+        <p>
+            Explore iconic characters and legendary movies from the Star Wars universe. Click on any character to reveal
+            their cinematic journey.
+        </p>
+
+        <a href="#">CLICK TO EXPLORE</a>
+    </section>
 </body>
 
 </html>
