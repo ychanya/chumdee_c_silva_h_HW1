@@ -1,1 +1,11 @@
 @use '../abstracts';
+
+body{
+    background-color: abstracts.$primary-color;
+    #hero-sect{
+        background-image: url(../images/hero_bg_dk.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+        height: 896px;
+    }
+}
