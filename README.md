@@ -1,4 +1,4 @@
-# “StarWars Guide [AJAX Redux]”⚡🌌
+# StarWars Guide [ AJAX Redux ]
 
 ![Star Wars](images/star-wars.jpg)
 
@@ -22,30 +22,22 @@ The goal of this assignment was to practice working with APIs, asynchronous data
 
 Here’s a snapshot of the skills and tools used in this project:
 
-*Languages 💻* 
+**Languages 💻** 
 
 HTML5, CSS3, JavaScript
 
-*Frameworks and Libraries 🛠️* 
+**Frameworks and Libraries 🛠️** 
 
 Sass, GreenSock
 
-*Data Handling 📡*
+**Data Handling 📡**
 
 AJAX, Fetch API, Template Element, Error Handling, Loading States
 
-*Tool 🧰* 
+**Tool 🧰** 
+
 
 Git, GitHub
-
-- Languages 💻
-HTML5, CSS3, JavaScript
-
-- Libraries 🛠️
-AJAX, GreenSock (GSAP)
-
-- Tools 🧰
-Git, GitHub, Figma, Browser DevTools
 
 <h2 id="features">Features 🌟</h2>
 
@@ -77,5 +69,6 @@ To run the project locally:
 
 If you have any questions or want to collaborate, feel free to reach out anytime!
 
-- [*Chanya Chumdee*](https://www.linkedin.com/in/chanya-chumdee-255b0634a) – Front-end Developer✨
-- [*Hannah Silva*](https://www.linkedin.com/in/hannah-melo-4036a0340/) – Motion Designer
+LinkedIn: [Chanya Chumdee](https://www.linkedin.com/in/chanya-chumdee-255b0634a)
+
+LinkedIn: [Hannah Silva](https://www.linkedin.com/in/hannah-melo-4036a0340/)
