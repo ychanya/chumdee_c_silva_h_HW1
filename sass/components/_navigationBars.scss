@@ -9,7 +9,7 @@ header {
         padding: 18px 25px 15px 25px;
         i{
             color: abstracts.$text-pri;
-            font-size: 26px;
+            font-size: 1.625rem;
         }
         img{
             width: 80px;
@@ -24,7 +24,7 @@ header {
         background-color: abstracts.$bg-color;
         z-index: 100;
         padding: 50px 58px;
-        font-size: 20px;
+        font-size: 1.25rem;
         border-bottom: 1px solid abstracts.$border-sec;
         transform: translateY(-100%);
         transition: transform 1s ease-in-out;
@@ -48,14 +48,14 @@ header {
             justify-content: space-between;  
             button {
                 color: abstracts.$text-pri;
-                font-size: 24px;
+                font-size: 1.5rem;
             }
        }
 
        #social-media-lists{
             @include abstracts.flex-row;
             gap: 24px;
-            font-size: 26px;
+            font-size: 1.625rem;
             border-top: 1.5px solid abstracts.$border-sec;
        }
     }
@@ -73,7 +73,7 @@ header {
             @include abstracts.flex-row;
             i{
                 color: abstracts.$text-pri;
-                font-size: 20px;
+                font-size: 1.25rem;
                 margin-right: 26px;
                 &:hover{
                     color: abstracts.$text-sec;
@@ -95,14 +95,15 @@ header {
                 background-color: abstracts.$secondary-color;
                 padding: 8px 12px;
                 border-radius: 25px;
+                border: 2px solid abstracts.$secondary-color;;
                 color: abstracts.$primary-color;
                 i{
                     margin-right: 4px;
-                    font-size: 20px;
+                    font-size: 1.25rem;
                 }
                 &:hover{
-                    background-color: #ffeb67;
-                    transition: all .3s ease-in-out;
+                    background: transparent;
+                    color: abstracts.$secondary-color;
                 }
             }
 

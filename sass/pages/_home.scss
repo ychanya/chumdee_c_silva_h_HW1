@@ -3,9 +3,87 @@
 body{
     background-color: abstracts.$primary-color;
     #hero-sect{
-        background-image: url(../images/hero_bg_dk.jpg);
+        background-image: url(../images/hero_bg_mb.jpg);
         background-repeat: no-repeat;
         background-size: cover;
-        height: 896px;
+        background-position: center;
+        height: 533px;
+        padding: 0 24px;
+        @include abstracts.flex-column;
+        justify-content: flex-end;
+        text-align: center;
+        gap: 26px;
+
+        h2{
+            background: linear-gradient(to right, #FDE047 50%, #FFFFFF 100%);
+            background-clip: text;
+            color: transparent;
+            font-family: sans-serif;
+            font-weight: 600;
+            font-size: 2rem;
+        }
+        p{
+            color: abstracts.$text-sec;
+            font-size: 1rem;
+        }
+        a{
+            color: abstracts.$secondary-color;
+            background-color: abstracts.$border-pri;
+            width: 200px;
+            padding: 4px;
+            border: 2px solid abstracts.$secondary-color ;
+            border-radius: 20px;
+            align-self: center;
+            &:hover{
+                transform: scale(1.05);
+                transition: all .3s ease-in-out;
+            }
+        }
+    }
+
+    @media screen and (min-width: 768px) {
+        #hero-sect{
+            background-image: url(../images/hero_bg_tb.jpg);
+            background-repeat: no-repeat;
+            background-size: cover;
+            height: 480px;
+            padding: 0 84px;
+
+            h2{
+                font-size: 3rem;
+            }
+            p{
+                font-size: 1.125rem;
+            }
+            a{
+                font-size: 1.25rem;
+                font-weight: 600;
+                font-family: sans-serif;
+                width: 242px;
+            }
+        }
+    }
+
+    @media screen and (min-width: 1200px) {
+        #hero-sect{
+            background-image: url(../images/hero_bg_dk.jpg);
+            background-repeat: no-repeat;
+            background-size: cover;
+            height: 896px;
+            padding: 0 203px;
+
+            h2{
+                font-size: 5rem;
+            }
+            p{
+                font-size: 1.5rem;
+            }
+            a{
+                font-size: 1.5rem;
+                font-weight: 600;
+                font-family: sans-serif;
+                width: 300px;
+            }
+        }
     }
 }
