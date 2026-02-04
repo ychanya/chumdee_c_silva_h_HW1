@@ -1,0 +1,41 @@
+@use '../abstracts';
+
+footer{
+    padding: 42px;
+    background-color: abstracts.$bg-color;
+    color: abstracts.$text-ter;
+    div{
+        @include abstracts.flex-column;
+        gap: 20px;
+        a {
+            color: abstracts.$text-ter; 
+            &:hover{
+                color: abstracts.$text-sec;
+                transition: all .3s ease-in-out;
+            } 
+        }
+        #nav-lists{
+            #nav-links{
+                @include abstracts.flex-column;
+                gap: 10px;
+            }
+            #social-lists-footer{
+                @include abstracts.flex-row;
+                gap: 20px;
+                padding-top: 10px;
+            }
+        }
+        p{
+            border-top: 2px solid abstracts.$border-sec;
+            padding-top: 20px;
+        }
+    }
+    @media  screen and (min-width: 768px) {
+        #nav-lists{
+           @include abstracts.flex-row;
+           align-items: end;
+           justify-content: space-between;
+        }
+    }  
+  
+}
