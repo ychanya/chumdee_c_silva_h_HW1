@@ -6,6 +6,7 @@ export function burgerMenu() {
 
     function toggleMobileMenu() {
         hamburgerMenu.classList.toggle("open");
+        document.body.classList.toggle("no-scroll");
     }
 
     hamburgerBtn.addEventListener("click",toggleMobileMenu);

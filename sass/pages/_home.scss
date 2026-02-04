@@ -41,6 +41,13 @@ body{
         }
     }
 
+    #main-sect{
+        margin: 70px 0;
+        #movie-con{
+            margin: 15px 0;
+        }
+    }
+
     @media screen and (min-width: 768px) {
         #hero-sect{
             background-image: url(../images/hero_bg_tb.jpg);
@@ -60,6 +67,12 @@ body{
                 font-weight: 600;
                 font-family: sans-serif;
                 width: 242px;
+            }
+        }
+
+        #main-sect{
+            #movie-con{
+                margin: 0;
             }
         }
     }
@@ -85,5 +98,8 @@ body{
                 width: 300px;
             }
         }
+    }
+    &.no-scroll {
+        overflow: hidden;
     }
 }
