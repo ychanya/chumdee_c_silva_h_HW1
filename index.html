@@ -5,9 +5,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Star Wars</title>
+    <link rel="icon" href="/images/icons8-star-wars-200.png">
     <link href="css/grid.css" rel="stylesheet">
     <link href="css/main.css" rel="stylesheet">
-    <script src="https://kit.fontawesome.com/bb4be9e166.js" crossorigin="anonymous"></script>
+    <script defer src="https://kit.fontawesome.com/bb4be9e166.js" crossorigin="anonymous"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.14.1/dist/gsap.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.14.1/dist/SplitText.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.2/dist/ScrollToPlugin.min.js"></script>
     <script type="module" defer src="js/home.js"></script>
 </head>
 
@@ -45,8 +49,8 @@
             </div>
 
             <ul>
-                <li><a href="#">Explore</a></li>
-                <li><a href="#">Visit Star Wars</a></li>
+                <li><a href="#main-sect">Explore</a></li>
+                <li><a href="https://www.starwars.com/" target="_blank">Visit Star Wars</a></li>
             </ul>
 
             <ul id="social-media-lists">
@@ -98,7 +102,7 @@
             </a>
 
             <div class="main-nav-wrap">
-                <a href="#overviewSect">Explore</a>
+                <a href="#main-sect" class="scroll-link">Explore</a>
                 <a id="starwars-web" href="https://www.starwars.com/" target="_blank">
                     <i class="fa-solid fa-jedi"></i>Visit Star Wars</a>
             </div>
@@ -112,9 +116,76 @@
             Explore iconic characters and legendary movies from the Star Wars universe. Click on any character to reveal
             their cinematic journey.
         </p>
-
-        <a href="#">CLICK TO EXPLORE</a>
+        <a href="#main-sect" class="scroll-link">CLICK TO EXPLORE</a>
     </section>
+
+    <main id="main-sect">
+        <h2 class="hidden">Explore characters</h2>
+
+        <section id="content-wrapper" class="grid-con">
+            <div id="characters-con" class="col-start-1 col-span-full m-col-start-2 m-col-span-4">
+                <h3>
+                    <i class="fa fa-users" aria-hidden="true"></i> CHARACTERS
+                </h3>
+                <svg id="loader" class="hidden" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+                    <radialGradient id="a2" cx=".66" fx=".66" cy=".3125" fy=".3125" gradientTransform="scale(1.5)">
+                        <stop offset="0" stop-color="#FFFFFF"></stop>
+                        <stop offset=".3" stop-color="#FFFFFF" stop-opacity=".9"></stop>
+                        <stop offset=".6" stop-color="#FFFFFF" stop-opacity=".6"></stop>
+                        <stop offset=".8" stop-color="#FFFFFF" stop-opacity=".3"></stop>
+                        <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"></stop>
+                    </radialGradient>
+                    <circle transform-origin="center" fill="none" stroke="url(#a2)" stroke-width="15"
+                        stroke-linecap="round" stroke-dasharray="200 1000" stroke-dashoffset="0" cx="100" cy="100"
+                        r="70">
+                        <animateTransform type="rotate" attributeName="transform" calcMode="spline" dur="2"
+                            values="360;0" keyTimes="0;1" keySplines="0 0 1 1" repeatCount="indefinite">
+                        </animateTransform>
+                    </circle>
+                    <circle transform-origin="center" fill="none" opacity=".2" stroke="#FFFFFF" stroke-width="15"
+                        stroke-linecap="round" cx="100" cy="100" r="70"></circle>
+                </svg>
+
+                <ul id="character-list">
+                    <!-- Display character lists-->
+                </ul>
+            </div>
+
+            <div id="movie-con" class="col-start-1 col-span-full m-col-start-6 m-col-span-6">
+                <p id="featured-text">FEATURED MOVIE</p>
+
+                <ul class="movie-wrapper">
+                    <div class="place-holder-text">
+                        <i class="fa-solid fa-film"></i>
+                        <h3>SELECT A CHARACTER</h3>
+                        <p>Click on any character to explore their movie details</p>
+                    </div>
+                    <!-- Display movies based on characters -->
+                </ul>
+
+                <template id="movie-template">
+                    <li>
+                        <h3 class="movie-heading"></h3>
+                        <article>
+                            <p class="movie-episode"></p>
+                            <p class="movie-release"><i class="fa-solid fa-video"></i> </p>
+                            <p class="movie-director"><i class="fa-solid fa-user"></i> </p>
+                        </article>
+
+                        <div class="movie-details">
+                            <img class="movie-img" src="#" alt="#">
+                            <article>
+                                <h4>Opening Crawl</h4>
+                                <p class="movie-opening-crawl"></p>
+                            </article>
+                        </div>
+                    </li>
+                </template>
+            </div>
+        </section>
+    </main>
+
+    <footer></footer>
 </body>
 
 </html>

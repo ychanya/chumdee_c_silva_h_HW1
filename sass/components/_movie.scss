@@ -1,0 +1,93 @@
+@use '../abstracts';
+
+#movie-con{
+    background-color: abstracts.$bg-color;
+    color: abstracts.$text-ter;
+    padding: 18px;
+    border: 0.5px solid abstracts.$border-pri;
+    border-radius: 16px;
+
+    .place-holder-text{
+        @include abstracts.flex-center-column;
+        gap: 14px;
+        margin: 50px 0;
+        text-align: center;
+        i{
+            font-size: 50px;
+        }
+        h3{
+            color: abstracts.$text-pri;
+            margin: 0;
+        }
+    }
+
+    #featured-text{
+        margin: 10px 0;
+        background-color: #303030;
+        width: 170px;
+        padding: 4px;
+        text-align: center;
+        border: 1px solid abstracts.$text-sec;
+        border-radius: 20px;
+    }
+    h3{
+        color: abstracts.$secondary-color;
+        margin-bottom: 10px;
+        font-family: sans-serif;
+    }
+    
+    .movie-wrapper{
+        @include abstracts.flex-column;
+        max-height: 600px;    
+        overflow-y: auto;     
+        scrollbar-width: thin;
+        scrollbar-color: abstracts.$border-sec transparent;
+        padding-right: 10px;
+            
+        li{
+            margin-bottom: 20px;
+           article{
+                @include abstracts.flex-row;
+                gap: 10px;
+            } 
+            .movie-details{
+                @include abstracts.flex-column;
+                gap: 16px;
+                margin-top: 16px;
+                article{
+                    @include abstracts.flex-column;
+                    h4{
+                        color: abstracts.$text-pri;
+                    }
+                    p{
+                        max-height: 150px;    
+                        overflow-y: auto;     
+                        scrollbar-width: thin;
+                        scrollbar-color: abstracts.$border-sec transparent;
+                        padding-right: 10px;
+                    }
+                }
+                img{
+                    width: 200px;         
+                    align-self: center;
+                }
+            }
+        }
+        
+    @media  screen and (min-width: 1200px) {
+        .movie-wrapper{
+            .movie-details{
+                @include abstracts.flex-row;
+                    article{
+                        p{
+                            max-height: 300px;   
+                        }
+                    }
+                    img{
+                        height: fit-content;
+                    }
+                }
+            }
+        }  
+    }
+}

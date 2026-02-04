@@ -1,0 +1,86 @@
+export function fetchData() {  
+
+    const charactersList = document.querySelector("#character-list");
+    const movieTemplate = document.querySelector("#movie-template");
+    const movieCon = document.querySelector(".movie-wrapper");
+    const loader = document.querySelector("#loader");
+    gsap.registerPlugin(ScrollToPlugin);
+
+    function getCharacters() {
+        loader.classList.toggle("hidden");
+        fetch("https://swapi.info/api/people")
+        
+        .then(results => results.json())
+        .then(function(results){
+
+            console.log(results);      
+            loader.classList.toggle("hidden");
+
+            charactersList.innerHTML = "";
+
+            results.forEach(character => {
+                const li = document.createElement("li");
+                const a = document.createElement("a");
+                const i = document.createElement("i");
+
+                a.textContent = character.name;
+                a.href = "#movie-con";
+                i.className = "fa-solid fa-angle-right";
+
+                li.appendChild(a);
+                li.appendChild(i);
+
+                charactersList.appendChild(li);
+
+                li.addEventListener("click", function() {
+                    getMovies(character.films);
+                });
+            });
+        })
+        .catch(function(err){
+            console.log(err);
+            const errorMsg = document.createElement("p");
+            errorMsg.textContent = "Oops! Something went wrong. Please check your internet connection or try again later.";
+            charactersList.appendChild(errorMsg);
+        });
+    }
+
+    function getMovies(movieUrls){
+
+        movieCon.innerHTML = ""; 
+
+        movieUrls.forEach(url => {
+            console.log(url);
+            fetch(url)
+            .then(res => res.json())
+            .then(function(movie){
+                const clone = movieTemplate.content.cloneNode(true);
+
+                clone.querySelector(".movie-heading").innerHTML = movie.title;
+                clone.querySelector(".movie-episode").innerHTML = `#Episode ${movie.episode_id}`;
+                clone.querySelector(".movie-release").innerHTML = `<i class="fa-solid fa-video"></i> ${movie.release_date}`;
+                clone.querySelector(".movie-director").innerHTML = `<i class="fa-solid fa-user"></i> ${movie.director}`;
+                
+                const img = clone.querySelector(".movie-img");
+                img.src = `images/posters/poster_${movie.episode_id}.jpg`;
+                img.alt = movie.title;
+
+                clone.querySelector(".movie-opening-crawl").innerHTML = movie.opening_crawl;
+                
+                movieCon.appendChild(clone);
+            })
+            .catch(function(error){
+                console.log(error);
+                movieCon.innerHTML = "<li class='error'>Movie details are currently unavailable. Please try again later.</li>";
+            });
+        });
+        
+        gsap.to(window, {
+            duration: 1,         
+            scrollTo: { y: "#movie-con" }, 
+            ease: "power2.inOut"   
+        });
+    }
+
+    getCharacters();
+}
