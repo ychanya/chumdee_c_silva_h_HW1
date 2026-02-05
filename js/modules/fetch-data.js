@@ -77,7 +77,10 @@ export function fetchData() {
         
         gsap.to(window, {
             duration: 1,         
-            scrollTo: { y: "#movie-con" }, 
+            scrollTo: { 
+                y: "#movie-con",
+                offsetY: 120
+            }, 
             ease: "power2.inOut"   
         });
     }
