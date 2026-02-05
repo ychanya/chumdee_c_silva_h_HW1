@@ -1,10 +1,11 @@
 export function fetchData() {  
 
+    gsap.registerPlugin(ScrollToPlugin);
+
     const charactersList = document.querySelector("#character-list");
     const movieTemplate = document.querySelector("#movie-template");
     const movieCon = document.querySelector(".movie-wrapper");
     const loader = document.querySelector("#loader");
-    gsap.registerPlugin(ScrollToPlugin);
 
     function getCharacters() {
         loader.classList.toggle("hidden");
@@ -13,7 +14,7 @@ export function fetchData() {
         .then(results => results.json())
         .then(function(results){
 
-            console.log(results);      
+            // console.log(results);      
             loader.classList.toggle("hidden");
 
             charactersList.innerHTML = "";
@@ -37,8 +38,8 @@ export function fetchData() {
                 });
             });
         })
-        .catch(function(err){
-            console.log(err);
+        .catch(function(error){
+            console.log(error);
             const errorMsg = document.createElement("p");
             errorMsg.textContent = "Oops! Something went wrong. Please check your internet connection or try again later.";
             charactersList.appendChild(errorMsg);
@@ -50,7 +51,7 @@ export function fetchData() {
         movieCon.innerHTML = ""; 
 
         movieUrls.forEach(url => {
-            console.log(url);
+            // console.log(url);
             fetch(url)
             .then(res => res.json())
             .then(function(movie){
