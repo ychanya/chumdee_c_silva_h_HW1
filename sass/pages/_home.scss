@@ -37,6 +37,7 @@ body{
         p{
             color: abstracts.$text-sec;
             font-size: 1rem;
+            visibility: hidden;
         }
         a{
             color: abstracts.$secondary-color;
@@ -50,6 +51,7 @@ body{
                 transform: scale(1.05);
                 transition: all .3s ease-in-out;
             }
+            visibility: hidden;
         }
         
     }
