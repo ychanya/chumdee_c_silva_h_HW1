@@ -3,17 +3,17 @@
 #movie-con{
     background-color: abstracts.$bg-color;
     color: abstracts.$text-ter;
-    padding: 18px;
+    padding: 1.125rem;
     border: 0.5px solid abstracts.$border-pri;
     border-radius: 16px;
 
     .place-holder-text{
         @include abstracts.flex-center-column;
-        gap: 14px;
-        margin: 50px 0;
+        gap: 0.875rem;
+        margin: 3.125rem 0;
         text-align: center;
         i{
-            font-size: 50px;
+            font-size: 3.125rem;
         }
         h3{
             color: abstracts.$text-pri;
@@ -22,53 +22,53 @@
     }
 
     #featured-text{
-        margin: 10px 0;
+        margin: 0.625rem 0;
         background-color: #303030;
-        width: 170px;
-        padding: 4px;
+        width: 10.625rem;
+        padding: 0.25rem;
         text-align: center;
         border: 1px solid abstracts.$text-sec;
         border-radius: 20px;
     }
     h3{
         color: abstracts.$secondary-color;
-        margin-bottom: 10px;
+        margin-bottom: 0.625rem;
         font-family: sans-serif;
     }
     
     .movie-wrapper{
         @include abstracts.flex-column;
-        max-height: 600px;    
+        max-height: 37.5rem;    
         overflow-y: auto;     
         scrollbar-width: thin;
         scrollbar-color: abstracts.$border-sec transparent;
         padding-right: 10px;
             
         li{
-            margin-bottom: 20px;
+            margin-bottom: 1.25rem;
            article{
                 @include abstracts.flex-row;
-                gap: 10px;
+                gap: 0.625rem;
             } 
             .movie-details{
                 @include abstracts.flex-column;
-                gap: 16px;
-                margin-top: 16px;
+                gap: 1rem;
+                margin-top: 1rem;
                 article{
                     @include abstracts.flex-column;
                     h4{
                         color: abstracts.$text-pri;
                     }
                     p{
-                        max-height: 160px;    
+                        max-height: 10rem;    
                         overflow-y: auto;     
                         scrollbar-width: thin;
                         scrollbar-color: abstracts.$border-sec transparent;
-                        padding-right: 10px;
+                        padding-right: 0.625rem;
                     }
                 }
                 img{
-                    width: 200px;         
+                    width: 12.5rem;         
                     align-self: center;
                 }
             }
@@ -80,7 +80,7 @@
                 @include abstracts.flex-row;
                     article{
                         p{
-                            max-height: 300px;   
+                            max-height: 18.75rem;   
                         }
                     }
                     img{

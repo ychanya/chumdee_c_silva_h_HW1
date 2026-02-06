@@ -1,12 +1,12 @@
 @use '../abstracts';
 
 footer{
-    padding: 42px;
+    padding: 2.625rem;
     background-color: abstracts.$bg-color;
     color: abstracts.$text-ter;
     div{
         @include abstracts.flex-column;
-        gap: 20px;
+        gap: 1.25rem;
         a {
             color: abstracts.$text-ter; 
             &:hover{
@@ -17,17 +17,17 @@ footer{
         #nav-lists{
             #nav-links{
                 @include abstracts.flex-column;
-                gap: 10px;
+                gap: 0.625rem;
             }
             #social-lists-footer{
                 @include abstracts.flex-row;
-                gap: 20px;
-                padding-top: 10px;
+                gap: 1.25rem;
+                padding-top: 0.625rem;
             }
         }
         p{
             border-top: 2px solid abstracts.$border-sec;
-            padding-top: 20px;
+            padding-top: 1.25rem;
         }
     }
     @media  screen and (min-width: 768px) {
