@@ -33,7 +33,7 @@ export function fetchData() {
 
                 charactersList.appendChild(li);
 
-                li.addEventListener("click", function() {
+                li.addEventListener("click", () => {
                     getMovies(character.films);
                 });
             });
