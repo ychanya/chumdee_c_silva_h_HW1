@@ -3,31 +3,32 @@
 #characters-con{
     background-color: abstracts.$bg-color;
     color: abstracts.$secondary-color;
-    padding: 18px;
+    padding: 1.125rem;
     border: 0.5px solid abstracts.$border-pri;
     border-radius: 16px;
    
     h3{
-        margin: 10px 0;
+        margin: 0.625rem 0;
     }
     a{
        color: abstracts.$text-pri; 
     }
     ul{
-        max-height: 500px;    
+        max-height: 31.25rem;    
         overflow-y: auto;     
         scrollbar-width: thin;
         scrollbar-color: abstracts.$border-sec transparent;
-        padding-right: 10px;
+        padding-right: 0.625rem;
 
         li {
             background-color: abstracts.$primary-color;
-            margin: 10px 0;
-            padding: 12px;
+            margin: 0.625rem 0;
+            padding: 0.75rem;
             border: 0.5px solid abstracts.$border-sec;
             border-radius: 10px;
             @include abstracts.flex-row;
             justify-content: space-between;
+            cursor: pointer;
 
             &:hover{
                 border-color: abstracts.$secondary-color;
@@ -42,7 +43,7 @@
 
     @media  screen and (min-width: 768px) {
         ul{
-            max-height: 600px;  
+            max-height: 37.5rem;  
         }
     }
     

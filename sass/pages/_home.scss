@@ -7,16 +7,16 @@ body{
         background-repeat: no-repeat;
         background-size: cover;
         background-position: center;
-        height: 533px;
-        padding: 0 24px;
+        height: 33.3125rem;
+        padding: 0 1.5rem;
         @include abstracts.flex-column;
         justify-content: flex-end;
         text-align: center;
-        gap: 50px;
+        gap: 3.125rem;
 
         #intro-container{
             position: relative;
-            margin-bottom: 50px;
+            margin-bottom: 3.125rem;
             h3{
                 color: abstracts.$secondary-color;
                 font-family: sans-serif;
@@ -42,8 +42,8 @@ body{
         a{
             color: abstracts.$secondary-color;
             background-color: abstracts.$border-pri;
-            width: 200px;
-            padding: 4px;
+            width: 12.5rem;
+            padding: 0.25rem;
             border: 2px solid abstracts.$secondary-color ;
             border-radius: 20px;
             align-self: center;
@@ -57,9 +57,9 @@ body{
     }
 
     #main-sect{
-        margin: 70px 0;
+        margin: 4.375rem 0;
         #movie-con{
-            margin: 15px 0;
+            margin: 0.9375rem 0;
         }
     }
 
@@ -68,16 +68,15 @@ body{
             background-image: url(../images/hero_bg_tb.jpg);
             background-repeat: no-repeat;
             background-size: cover;
-            height: 480px;
-            padding: 0 84px;
+            height: 30rem;
+            padding: 0 5.25rem;
 
             #intro-container {
-                margin-bottom: 50px;
+                margin-bottom: 3.125rem;
                 h3 { 
                     font-size: 2.5rem;
                 }
             }
-       
             p{
                 font-size: 1.125rem;
             }
@@ -85,7 +84,7 @@ body{
                 font-size: 1.25rem;
                 font-weight: 600;
                 font-family: sans-serif;
-                width: 242px;
+                width: 15.125rem;
             }
         }
 
@@ -101,11 +100,11 @@ body{
             background-image: url(../images/hero_bg_dk.jpg);
             background-repeat: no-repeat;
             background-size: cover;
-            height: 896px;
-            padding: 0 203px;
+            height: 56rem;
+            padding: 0 12.6875rem;
 
             #intro-container {
-                margin-bottom: 100px;
+                margin-bottom: 6.25rem;
 
                 h3 { 
                     font-size: 4rem;
@@ -118,7 +117,7 @@ body{
                 font-size: 1.5rem;
                 font-weight: 600;
                 font-family: sans-serif;
-                width: 300px;
+                width: 18.75rem;
             }
         }
     }
