@@ -6,10 +6,12 @@ export function fetchData() {
     const movieTemplate = document.querySelector("#movie-template");
     const movieCon = document.querySelector(".movie-wrapper");
     const loader = document.querySelector("#loader");
+    // Define base URL in a single place, so it can be updated easily if the API changes!!!
+    const baseUrl = "https://swapi.info/api";
 
     function getCharacters() {
         loader.classList.toggle("hidden");
-        fetch("https://swapi.info/api/people")
+        fetch(`${baseUrl}/people`)
         
         .then(results => results.json())
         .then(function(results){
@@ -40,6 +42,7 @@ export function fetchData() {
         })
         .catch(function(error){
             console.log(error);
+            loader.classList.toggle("hidden");
             const errorMsg = document.createElement("p");
             errorMsg.textContent = "Oops! Something went wrong. Please check your internet connection or try again later.";
             charactersList.appendChild(errorMsg);
