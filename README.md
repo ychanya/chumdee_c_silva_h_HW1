@@ -6,11 +6,11 @@ A responsive Star Wars character and movie guide using SWAPI. This project displ
 
 # Table of Contents
 
-- About
-- Skills
-- Features
-- Installation
-- Contact
+- [About](#about)
+- [Skills](#skills)
+- [Features](#features)
+- [Installation](#installation)
+- [Contact](#contact)
 
 <h2 id="about">About 🧩</h2> 
 
