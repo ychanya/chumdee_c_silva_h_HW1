@@ -59,17 +59,22 @@ export function fetchData() {
             .then(res => res.json())
             .then(function(movie){
                 const clone = movieTemplate.content.cloneNode(true);
+                const movieHeading = clone.querySelector(".movie-heading");
+                const movieEpisode = clone.querySelector(".movie-episode");
+                const movieRelease = clone.querySelector(".movie-release");
+                const movieDirector =  clone.querySelector(".movie-director");
+                const movieOpeningCrawl = clone.querySelector(".movie-opening-crawl");
 
-                clone.querySelector(".movie-heading").innerHTML = movie.title;
-                clone.querySelector(".movie-episode").innerHTML = `#Episode ${movie.episode_id}`;
-                clone.querySelector(".movie-release").innerHTML = `<i class="fa-solid fa-video"></i> ${movie.release_date}`;
-                clone.querySelector(".movie-director").innerHTML = `<i class="fa-solid fa-user"></i> ${movie.director}`;
+                movieHeading.innerHTML = movie.title;
+                movieEpisode.innerHTML = `#Episode ${movie.episode_id}`;
+                movieRelease.innerHTML = `<i class="fa-solid fa-video"></i> ${movie.release_date}`;
+                movieDirector.innerHTML = `<i class="fa-solid fa-user"></i> ${movie.director}`;
                 
                 const img = clone.querySelector(".movie-img");
                 img.src = `images/posters/poster_${movie.episode_id}.jpg`;
                 img.alt = movie.title;
 
-                clone.querySelector(".movie-opening-crawl").innerHTML = movie.opening_crawl;
+                movieOpeningCrawl.innerHTML = movie.opening_crawl;
                 
                 movieCon.appendChild(clone);
             })
